@@ -1,3 +1,10 @@
+# php 設定檔
+* 先檢查有沒有載入
+```
+Configuration File (php.ini) Path	/usr/local/etc/php
+Loaded Configuration File	(none)
+```
+
 # 參數
 ## [PHP FPM Max Children]()
 
