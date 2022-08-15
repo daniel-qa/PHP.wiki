@@ -18,3 +18,8 @@ PHP-FPM 的 process manager 設定可在 pool 設定檔中調整，
 建議可以[開啟 PHP-FPM 服務的狀態監控網頁](https://blog.gtwang.org/linux/nginx-enable-php-fpm-status-page-tutorial/)，
 方便觀察調整後的效果。
 ```
+
+* 設定檔路徑
+```
+/etc/php/7.1/fpm/pool.d/www.conf
+```
