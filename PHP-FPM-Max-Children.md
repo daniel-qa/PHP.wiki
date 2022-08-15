@@ -14,5 +14,7 @@ PHP-FPM 的 process manager 設定可在 pool 設定檔中調整，
 而 PHP 7 的 PHP-FPM 設定檔則是放在 /etc/opt/rh/rh-php71/php-fpm.d/www.conf。
 設定檔的實際位置也會跟安裝的方式有關，如果您系統上的 PHP-FPM 的設定檔位置不同，就自己尋找一下類似的路徑。
 
-在調整 PHP-FPM 的行程管理規則時，建議可以[開啟 PHP-FPM 服務的狀態監控網頁](https://blog.gtwang.org/linux/nginx-enable-php-fpm-status-page-tutorial/)，方便觀察調整後的效果。
+在調整 PHP-FPM 的行程管理規則時，
+建議可以[開啟 PHP-FPM 服務的狀態監控網頁](https://blog.gtwang.org/linux/nginx-enable-php-fpm-status-page-tutorial/)，
+方便觀察調整後的效果。
 ```
