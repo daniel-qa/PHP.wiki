@@ -20,25 +20,24 @@ request_slowlog_timeout = 2
 3）测试
 
 在测试站点里新建一个test.php文件，写入如下内容：
-
+```
 <?php
 echo “1”;
 sleep (5);
 echo “2”;
+```
 然后在浏览器里或者使用curl命令去访问
 
 curl  http://ip/test.php
 4）结果分析
 
 访问test.php时，我们能感觉到它短暂卡死，大概5秒后出现结果。此时到/data/logs/php-slow.log里查看，有如下内容：
-
+```
 [pool www] pid 6368
 script_filename = /data/wwwroot/aminglinux.cc/test.php
 [0x00007ff8c821f090] sleep() /data/wwwroot/aminglinux.cc/test.php：3
+```
+
 这个slow log，不仅可以记录哪一个文件慢，而且也可以记录具体哪一行的什么函数。
 
 有了它，一旦网站访问卡顿，我们就非常方便地找到问题点了。
------------------------------------
-©著作权归作者所有：来自51CTO博客作者Max_LP的原创作品，请联系作者获取转载授权，否则将追究法律责任
-PHP网站打开太慢，如何解决！
-https://blog.51cto.com/u_14199566/2382732
