@@ -1,5 +1,5 @@
 # php 設定檔
-* 先檢查有沒有載入
+* 先檢查有沒有載入( phpinfo)
 ```
 Configuration File (php.ini) Path	/usr/local/etc/php
 Loaded Configuration File	(none)
