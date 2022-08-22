@@ -1,13 +1,13 @@
 * [Laravel 設定 php fpm](https://github.com/daniel-qa/PHP/wiki/Laravel-%E8%A8%AD%E5%AE%9A-php-fpm)
 
-# php 設定檔
-* 先檢查有沒有載入( phpinfo)
+* php 設定檔
+ **先檢查有沒有載入( phpinfo)**
 ```
 Configuration File (php.ini) Path	/usr/local/etc/php
 Loaded Configuration File	(none)
 ```
 
-# 參數
+* 參數
 ## [PHP FPM Max Children]()
 
 
