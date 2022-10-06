@@ -1,5 +1,7 @@
+https://blog.gtwang.org/web-development/php-ini-large-file-upload-configuration/
+
 * 相關參數
-hp.ini
+php.ini
 ```
 memory_limit = 1000M
 post_max_size = 500M
