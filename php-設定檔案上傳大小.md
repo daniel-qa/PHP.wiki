@@ -15,6 +15,14 @@ max_input_time = 600
 
 > 記憶體用量上限 > POST 大小上限 > 上傳檔案大小上限
 
+* 時間設定
+```
+; PHP 指令稿執行時間上限（秒）
+max_execution_time = 600
+
+; PHP 指令稿解析輸入資料時間上限（秒）
+max_input_time = 600
+```
 
 預設
 ```
