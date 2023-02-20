@@ -137,3 +137,16 @@ public function view($slug)
 	$this->load->view('temp/footer');
 }
 ```
+
+### 建立一個View
+
+在View的news資料夾下建立一個view.php，加入代碼：
+```
+<?php
+echo '<h2>'.$news_item['title'].'</h2>';
+echo $news_item['text'];
+```
+* 結語
+
+CI～第一個「活」頁面完成！
+
