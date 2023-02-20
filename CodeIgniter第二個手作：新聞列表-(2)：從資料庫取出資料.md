@@ -70,3 +70,11 @@ class News extends CI_Controller
 	}
 }
 ```
+
+程式在一開始的時候載入Model，也就是「資料庫連線」及get_news()。建立兩個畫面「全部列表」及「單頁顯示」，分別是index()及view()。
+
+在View的目錄下建立一個news的資料夾
+
+老生常談裡有view的路徑！
+
+（雞婆之再貼一次：application/views）
