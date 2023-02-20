@@ -42,7 +42,7 @@ public function get_news($slug = FALSE)
 
 ## 建立一個框架
 
-###　建立一個空的controller
+### 建立一個空的controller
 
 後面再來細細補充他的功能。
 
