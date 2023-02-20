@@ -114,3 +114,26 @@ public function index()
 <?php endforeach ?>
 ```
 將View接收到的參數$new按迴圈將內容讀出並print出來。
+
+## 顯示單篇新聞
+
+### 控制器：補上View()
+
+現在我們要來做「單頁」的部分，一樣從model取得資料，記得要將$slug傳入，再載入視覺頁面。
+```
+public function view($slug)
+{
+	$data['news_item'] = $this->news_model->get_news($slug);
+
+	if (empty($data['news_item']))
+	{
+		show_404();
+	}
+
+	$data['title'] = $data['news_item']['title'];
+
+	$this->load->view('temp/header', $data);
+	$this->load->view('news/view', $data);
+	$this->load->view('temp/footer');
+}
+```
