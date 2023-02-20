@@ -86,3 +86,15 @@ class News extends CI_Controller
 首先我們要先取得資料庫的資料，並且給頁面一個名字，把這兩個丟進陣列後傳給View。
 
 並且讓畫面上顯示三種元素，「頁首」、「頁尾」、「內容」。
+
+```
+public function index()
+{
+	$data['news'] = $this->news_model->get_news();
+	$data['title'] = 'News archive';
+
+	$this->load->view('temp/header', $data);
+	$this->load->view('news/index', $data);
+	$this->load->view('temp/footer');
+}
+```
