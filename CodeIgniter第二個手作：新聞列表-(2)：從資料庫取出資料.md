@@ -78,3 +78,11 @@ class News extends CI_Controller
 老生常談裡有view的路徑！
 
 （雞婆之再貼一次：application/views）
+
+## 顯示新聞列表
+
+### 控制器：補上index()
+
+首先我們要先取得資料庫的資料，並且給頁面一個名字，把這兩個丟進陣列後傳給View。
+
+並且讓畫面上顯示三種元素，「頁首」、「頁尾」、「內容」。
