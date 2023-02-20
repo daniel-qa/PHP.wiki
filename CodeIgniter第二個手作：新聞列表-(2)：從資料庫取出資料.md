@@ -39,3 +39,29 @@ public function get_news($slug = FALSE)
 	return $query->row_array();
 }
 ```
+
+## 建立一個框架
+
+###　建立一個空的controller
+
+後面再來細細補充他的功能。
+
+```
+<?php
+class News extends CI_Controller 
+{
+	public function __construct()
+	{
+		parent::__construct();
+		$this->load->model('news_model');
+	}
+	public function index()
+	{
+		$data['news'] = $this->news_model->get_news();
+	}
+	public function view($slug)
+	{
+		$data['news'] = $this->news_model->get_news($slug);
+	}
+}
+```
