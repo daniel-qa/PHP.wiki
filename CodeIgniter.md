@@ -2,8 +2,9 @@
 
 [CodeIgniter 使用手冊](https://codeigniter.tw/userguide3/index.html#id4)
 
-* ex
- [CodeIgniter第二個手作：新聞列表 (2)：從資料庫取出資料]()
+* EX
+
+ [CodeIgniter第二個手作：新聞列表 (2)：從資料庫取出資料](https://github.com/daniel-qa/PHP/wiki/CodeIgniter%E7%AC%AC%E4%BA%8C%E5%80%8B%E6%89%8B%E4%BD%9C%EF%BC%9A%E6%96%B0%E8%81%9E%E5%88%97%E8%A1%A8-(2)%EF%BC%9A%E5%BE%9E%E8%B3%87%E6%96%99%E5%BA%AB%E5%8F%96%E5%87%BA%E8%B3%87%E6%96%99)
  
 
 *  api 程叫流程
