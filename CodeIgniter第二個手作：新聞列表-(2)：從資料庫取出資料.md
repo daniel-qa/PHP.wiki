@@ -98,3 +98,19 @@ public function index()
 	$this->load->view('temp/footer');
 }
 ```
+
+### 建立一個View
+
+在news的資料夾下建立index.php，放入以下代碼：
+```
+<?php foreach ($news as $news_item): ?>
+
+    <h2><?php echo $news_item['title'] ?></h2>
+    <div id="main">
+        <?php echo $news_item['text'] ?>
+    </div>
+    <p><a href="view/<?php echo $news_item['slug'] ?>">View article</a></p>
+
+<?php endforeach ?>
+```
+將View接收到的參數$new按迴圈將內容讀出並print出來。
