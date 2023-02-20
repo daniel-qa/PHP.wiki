@@ -13,7 +13,7 @@ View ：application/views
 
 * 建立資料模組
 
-在Model的資料夾下建立一個 news_model.php，並加上下列程式碼，前一篇有介紹到「資料庫載入」，我們在類別一宣告時便載入資料庫。
+在Model的資料夾下建立一個 **news_model.php**，並加上下列程式碼，前一篇有介紹到「資料庫載入」，我們在類別一宣告時便載入資料庫。
 ```
 <?php
 class News_model extends CI_Model 
