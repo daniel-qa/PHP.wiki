@@ -1,6 +1,6 @@
 https://events.storm.mg/codingstyle/project_structure/codeigniter.html
 
-
+```
 PHP：Codeigniter 專案資料夾結構
 Codeigniter 專案資料夾比較簡化
 建議是將不同功能性檔案依名稱或資料夾分類
@@ -27,3 +27,4 @@ third_party
 第三方程式，也可改用 composer 的 vendor 資料夾
 views：網頁模板
 vendor：composer 安裝模組目錄
+```
