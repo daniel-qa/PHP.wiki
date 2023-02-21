@@ -9,7 +9,7 @@
 ```
 * [Codeigniter 專案資料夾結構](https://github.com/daniel-qa/PHP/wiki/Codeigniter-%E5%B0%88%E6%A1%88%E8%B3%87%E6%96%99%E5%A4%BE%E7%B5%90%E6%A7%8B)
 
-* [$this->load->model() 用法]()
+* [$this->load->model() 用法](https://github.com/daniel-qa/PHP/wiki/$this--load--model()-%E7%94%A8%E6%B3%95)
 
 * EX
 
