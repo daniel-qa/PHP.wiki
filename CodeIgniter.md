@@ -32,6 +32,8 @@ $arr_allclass = $this->schoolfunc_model->GetAllClass($account['MemberID'], $EduF
 
 ies/models/schoolfunc_model.php
 
+GetAllClass()
+
 
 
 ```
