@@ -28,9 +28,9 @@ $arr_allclass = $this->schoolfunc_model->GetAllClass($account['MemberID'], $EduF
 ```
 程式位置
 ```
-/app/cms/system/application/modules/ies/models
+/app/cms/system/application/modules/
 
-schoolinfo_model.php
+../ies/schoolinfo_model.php
 
 
 
