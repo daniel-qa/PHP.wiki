@@ -36,11 +36,7 @@ GetAllClass()
 
 ```
 
-* function
-```
-function GetAllClass($MemberID , $EduFrame=2 , $User_IDLevel='T' , $AcademicYear="", $SOrder="" , $SchoolID=0) {
 
-```
 
 
 ***
