@@ -34,8 +34,6 @@ ies/models/schoolfunc_model.php
 
 GetAllClass()
 
-
-
 ```
 
 
