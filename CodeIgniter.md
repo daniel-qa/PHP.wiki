@@ -26,7 +26,7 @@
 $arr_allclass = $this->schoolfunc_model->GetAllClass($account['MemberID'], $EduFrame, $data['User_IDLevel'], $AcademicYear, $SOrder) ;
 
 ```
-程式位置
+* 程式位置
 ```
 /app/cms/system/application/modules/
 
@@ -36,6 +36,7 @@ GetAllClass()
 
 ```
 
+* function
 ```
 function GetAllClass($MemberID , $EduFrame=2 , $User_IDLevel='T' , $AcademicYear="", $SOrder="" , $SchoolID=0) {
 
