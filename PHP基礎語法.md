@@ -39,3 +39,15 @@ if ($t<"10") {
 ?>
 
 ```
+
+* 判斷空值
+```
+// isset() 判斷變數是否存在
+echo "isset: <br>";
+var_dump(isset($a));    // bool(false)
+var_dump(isset($b));    // bool(true)
+
+// empty() 判斷變數是否為空值
+var_dump(empty($a));    // bool(true)
+var_dump(empty($b));    // bool(true)
+```
