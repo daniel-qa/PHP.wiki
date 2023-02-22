@@ -25,7 +25,6 @@ if ($t<"20") {
 
 * PHP - if...elseif....else 
 
-* 语法
 ```
 <?php
 $t=date("H");
