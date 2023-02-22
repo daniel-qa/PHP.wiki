@@ -30,7 +30,7 @@ $arr_allclass = $this->schoolfunc_model->GetAllClass($account['MemberID'], $EduF
 ```
 /app/cms/system/application/modules/
 
-ies/models/schoolinfo_model.php
+ies/models/schoolfunc_model.php
 
 
 
