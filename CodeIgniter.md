@@ -20,6 +20,23 @@
 ```
 會先進到 /controllers
 ```
+* 呼叫 modules 函式範例
+
+```
+$arr_allclass = $this->schoolfunc_model->GetAllClass($account['MemberID'], $EduFrame, $data['User_IDLevel'], $AcademicYear, $SOrder) ;
+
+```
+程式位置
+```
+/app/cms/system/application/modules/ies/models
+
+schoolinfo_model.php
+
+
+
+```
+
+
 ***
 
 ### CodeIgniter
