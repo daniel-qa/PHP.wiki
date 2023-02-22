@@ -1,3 +1,4 @@
+* [基礎語法]()
 * [CI (CodeIgniter) ](https://github.com/daniel-qa/PHP/wiki/CodeIgniter)
 
 * [Laravel 設定 php fpm](https://github.com/daniel-qa/PHP/wiki/Laravel-%E8%A8%AD%E5%AE%9A-php-fpm)
