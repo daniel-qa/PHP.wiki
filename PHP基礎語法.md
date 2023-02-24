@@ -50,3 +50,15 @@ var_dump(isset($b));    // bool(true)
 var_dump(empty($a));    // bool(true)
 var_dump(empty($b));    // bool(true)
 ```
+
+### PHP 變數 Variables
+PHP 變數（Variables）設定非常簡單，不用宣告就能直接設定一個變數並賦予變數值，而且 PHP 變數有許多種不同的型態，例如常見的[字串](https://www.wibibi.com/info.php?tid=292)變數 String、整數變數 Integer、浮點數 Float、布林值 Boolean、[陣列](https://www.wibibi.com/info.php?tid=80) Array、物件 Object ... 等，提供 [PHP](https://www.wibibi.com/c.php?cid=5) 程式各種不同的應用，這些變數型態在本篇都會有詳細的介紹，[PHP](https://www.wibibi.com/c.php?cid=5) 學習到後面幾乎不可能不使用變數，PHP 的絕大多數函數也都接受直接帶入 PHP 變數的寫法，所以對於初學者來說，把 PHP 變數的基礎打好是非常重要的，這裡先看個簡單的 PHP 變數例子。
+
+PHP 變數 Variables 簡單舉例
+```
+<?php
+　$V=1;
+　$V1="Wibibi";
+　$x='welcome';
+?>
+```
