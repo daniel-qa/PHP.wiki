@@ -88,3 +88,9 @@ PHP count 去統計 $Arr 總共有多少個陣列元素，
 參數填入 COUNT_RECURSIVE，或者是填入 1 
 可以計算下面的的元素，
 只有寫 count($Arr) 的話，僅會統計第一層。
+
+* 印 int 值
+```
+var_dump($x);
+var_dump(is_int($x));
+```
