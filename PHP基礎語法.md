@@ -64,6 +64,12 @@ PHP 變數 Variables 簡單舉例
 ```
 
 ###  count 統計二維陣列元素的數量
+
+<?php
+$Arr=array( 'a' , 'b' , 'c' );
+echo count($Arr);
+?>
+
 ```
 <?php
 $Arr= array('A'  => array('1', '2', '3'),
