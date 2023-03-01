@@ -6,6 +6,7 @@ if (expr)
   statement
 ?>
 ```
+
 ```
 <?php
 if ($a > $b)
