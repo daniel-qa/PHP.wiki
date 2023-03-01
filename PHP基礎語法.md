@@ -62,3 +62,18 @@ PHP 變數 Variables 簡單舉例
 　$x='welcome';
 ?>
 ```
+
+###  count 統計二維陣列元素的數量
+```
+<?php
+$Arr= array('A'  => array('1', '2', '3'),
+　'B'  => array('4', '5','6'));
+echo count($Arr, COUNT_RECURSIVE);
+?>
+```
+輸出結果：8
+
+PHP count 去統計 $Arr 總共有多少個陣列元素，
+參數填入 COUNT_RECURSIVE，或者是填入 1 
+可以計算下面的的元素，
+只有寫 count($Arr) 的話，僅會統計第一層。
