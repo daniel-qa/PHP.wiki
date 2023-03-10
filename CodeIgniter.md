@@ -1,5 +1,5 @@
 
-### [連接資料庫]()
+### [連接資料庫](https://github.com/daniel-qa/PHP/wiki/%E9%80%A3%E6%8E%A5%E8%B3%87%E6%96%99%E5%BA%AB)
 
 
 [CodeIgniter 使用手冊](https://codeigniter.tw/userguide3/index.html#id4)
