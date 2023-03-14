@@ -1,3 +1,7 @@
+* console.log
+```
+console.log("Hello world!");
+```
 
 HTML DOM console.trace() 方法
 ```
