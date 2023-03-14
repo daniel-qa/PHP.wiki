@@ -1,5 +1,8 @@
 
 HTML DOM console.trace() 方法
+```
+console.trace();
+```
 
 ```
 function myFunction() {
