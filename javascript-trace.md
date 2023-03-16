@@ -49,3 +49,5 @@ function myOtherFunction() {
 在下列可練習
 
 https://www.runoob.com/try/try.php?filename=tryjsref_console_trace
+
+https://www.w3schools.com/js/js_debugging.asp
