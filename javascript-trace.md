@@ -3,6 +3,9 @@
 * console.log
 ```
 console.log("Hello world!");
+
+console.log("===> common_init()");
+
 ```
 
 [js中不存在exit函数，程序的运行中断停止，可使用return](https://www.cnblogs.com/zjfazc/archive/2012/06/29/2570235.html)
