@@ -1,3 +1,5 @@
+> console 的設定，可以選擇"保留歷史log" ,**preserve log**
+
 * console.log
 ```
 console.log("Hello world!");
