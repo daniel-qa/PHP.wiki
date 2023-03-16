@@ -5,7 +5,6 @@ return;
 * 簡易 Debug 範例
 
 ```
-
 <!DOCTYPE html>
 <html>
 <body>
