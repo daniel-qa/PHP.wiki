@@ -1,4 +1,4 @@
-> console 的設定，可以選擇"保留歷史log" ,**preserve log**
+> console 的設定，可以選擇"保留歷史log" ,**「Preserve log」**
 
 * console.log
 ```
