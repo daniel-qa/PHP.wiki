@@ -52,3 +52,10 @@ function myOtherFunction() {
 https://www.runoob.com/try/try.php?filename=tryjsref_console_trace
 
 https://www.w3schools.com/js/js_debugging.asp
+
+
+* wait 
+```
+  wait(2) // 同步等待 2 秒
+```
+https://wehelp.tw/topic/5187528625750016
