@@ -8,3 +8,9 @@
 		//初始化 config service
 		$this->obj_config_service = new IesApi\Service\Config_service();
 ```
+
+
+```
+	$obj_auth_integrator                = new \IesApi\Integrator\Auth_integrator();
+```
+Auth_integrator.php
