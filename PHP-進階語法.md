@@ -12,8 +12,7 @@
 		$this->obj_config_service = new IesApi\Service\Config_service();
 ```
 
-
+* Auth_integrator.php
 ```
 	$obj_auth_integrator                = new \IesApi\Integrator\Auth_integrator();
 ```
-Auth_integrator.php
