@@ -1,6 +1,6 @@
 * [PHP基礎語法](https://github.com/daniel-qa/PHP/wiki/PHP%E5%9F%BA%E7%A4%8E%E8%AA%9E%E6%B3%95)
 
-* [PHP進階語法]()
+* [PHP進階語法](https://github.com/daniel-qa/PHP/wiki/PHP-%E9%80%B2%E9%9A%8E%E8%AA%9E%E6%B3%95)
 
 * [CI (CodeIgniter) ](https://github.com/daniel-qa/PHP/wiki/CodeIgniter)
 
