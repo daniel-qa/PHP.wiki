@@ -1,3 +1,9 @@
+* Alret 
+先確認程式是否有執行該處
+```
+alert("Hello World");
+```
+
 > console 的設定，可以選擇"保留歷史log" ,**「Preserve log」**
 
 * console.log
