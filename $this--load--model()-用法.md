@@ -30,7 +30,8 @@ class Demo extends CI_Controller {
 }
 ```
 
-在ci中$this->load大部份都是用來載入東西的。
+在ci中 **$this->load大部份都是用來載入東西的**。
+
 我不太否認其實ci用$this->load->view()來載入樣板是一件……有違和感的事就是了。
 (所以我自己就改成用view(), 來處理樣板，其實也就只是寫個helper而已)
 
