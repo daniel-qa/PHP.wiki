@@ -1,4 +1,4 @@
-* [php js渲染顺序]()
+* [php js渲染顺序](https://github.com/daniel-qa/PHP/wiki/php-js%E6%B8%B2%E6%9F%93%E9%A1%BA%E5%BA%8F)
 
 * [PHP基礎語法](https://github.com/daniel-qa/PHP/wiki/PHP%E5%9F%BA%E7%A4%8E%E8%AA%9E%E6%B3%95)
 
