@@ -30,4 +30,4 @@ models/ 目录下的模型类
 
 ### [什么是 Session 数据？](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id26)
 
-CodeIgniter 还提供了两种特殊类型的 session 数据：**flashdata 和 tempdata **，
+CodeIgniter 还提供了两种特殊类型的 session 数据：**flashdata 和 tempdata**，
