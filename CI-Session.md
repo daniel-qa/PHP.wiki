@@ -23,3 +23,61 @@ Session 数据是个简单的数组，带有一个特定的 session ID （cookie
 CodeIgniter 使用了相同的方式来访问 session 数据，同时使用了 PHP 自带的 session 处理机制， 使用 session 数据和操作 $_SESSION
 数组一样简单（包括读取，设置，取消设置）。
 另外，CodeIgniter 还提供了两种特殊类型的 session 数据：flashdata 和 tempdata ，在下面将有介绍。
+
+* 获取sessioon
+```
+ - $_SESSION['item']
+ - $this->session->item
+ - $this->session->userdata('item');
+
+$name = $_SESSION['name'];
+
+// or:
+
+$name = $this->session->name
+
+// or:
+
+$name = $this->session->userdata('name');
+```
+* 添加session
+
+使用set_userdata方法
+
+$this->session->set_userdata($array);
+
+具体使用如下
+```
+$newdata = array(
+    'username'  => 'johndoe',
+    'email'     => 'johndoe@some-site.com',
+    'logged_in' => TRUE
+);
+
+$this->session->set_userdata($newdata);
+```
+如果你只想添加一对 键名=》键值,可以像这样
+```
+$this->session->set_userdata('some_name', 'some_value');
+```
+当你想要检查某个session值是否存在的时候可以使用has_userdata 和isset
+```
+$this->session->has_userdata('some_name');
+isset($_SESSION['some_name'])
+```
+* 删除session
+```
+unset($_SESSION['some_name']);
+
+// or multiple values:
+
+unset(
+    $_SESSION['some_name'],
+    $_SESSION['another_name']
+);
+$this->session->unset_userdata('some_name');
+
+$array_items = array('username', 'email');
+
+$this->session->unset_userdata($array_items);
+```
