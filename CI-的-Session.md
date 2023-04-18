@@ -30,4 +30,6 @@ models/ 目录下的模型类
 
 ### [什么是 Session 数据？](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id26)
 
+Session 数据是个简单的数组，带有一个特定的 session ID （cookie）。
+
 CodeIgniter 还提供了两种特殊类型的 session 数据：**flashdata 和 tempdata**，
