@@ -19,7 +19,7 @@ config/ 目录下的用户自定义配置文件
 system/language/ 目录下的语言文件
 models/ 目录下的模型类
 ```
-要实现自动加载资源，你可以打开 application/config/autoload.php 文件，然后将 **你需要自动加载的项添加到 autoload 数组中**。你可以在该文件中的每种类型的 autoload 数组的注释中找到相应的提示。
+**要实现自动加载资源，你可以打开 **application/config/autoload.php 文件，然后将你需要自动加载的项添加到 autoload 数组中**。你可以在该文件中的每种类型的 autoload 数组的注释中找到相应的提示。
 
 注解
 
