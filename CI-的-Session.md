@@ -33,3 +33,7 @@ models/ 目录下的模型类
 Session 数据是个简单的数组，带有一个特定的 session ID （cookie）。
 
 CodeIgniter 还提供了两种特殊类型的 session 数据：**flashdata 和 tempdata**，
+
+注解
+
+在之前的 CodeIgniter 版本中，常规的 session 数据被称之为 'userdata' ，当文档中出现这个词时请记住这一点。 大部分都是用于解释自定义 'userdata' 方法是如何工作的。
