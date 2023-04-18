@@ -38,10 +38,10 @@ $name = $this->session->userdata('name');
 ```
 * 添加session
 
-使用set_userdata方法
-
+使用**set_userdata**方法
+```
 $this->session->set_userdata($array);
-
+```
 具体使用如下
 ```
 $newdata = array(
