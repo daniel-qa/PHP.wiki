@@ -37,3 +37,53 @@ CodeIgniter 还提供了两种特殊类型的 session 数据：**flashdata 和 t
 注解
 
 在之前的 CodeIgniter 版本中，常规的 session 数据被称之为 'userdata' ，当文档中出现这个词时请记住这一点。 大部分都是用于解释自定义 'userdata' 方法是如何工作的。
+
+### [Flashdata](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id30)
+
+CodeIgniter 支持 "flashdata" ，它指的是一种只对下一次请求有效的 session 数据， 之后将会自动被清除。
+
+这用于一次性的信息时特别有用，例如错误或状态信息（诸如 "第二条记录删除成功" 这样的信息）。
+
+要注意的是，flashdata 就是常规的 session 变量，只不过以特殊的方式保存在 '__ci_vars' 键下 （警告：请不要乱动这个值）。
+
+### [Tempdata](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id31)
+
+CodeIgniter 还支持 "tempdata" ，它指的是一种带有有效时间的 session 数据， 当它的有效时间已过期，或在有效时间内被删除，都会自动被清除。
+
+和 flashdata 一样， tempdata 也是常规的 session 变量，只不过以特殊的方式保存在 '__ci_vars' 键下 （再次警告：请不要乱动这个值）。
+
+将已有的值标记为 "tempdata" ，只需简单的将要标记的键值和过期时间（单位为秒）传给 mark_as_temp() 方法即可:
+
+// 'item' will be erased after 300 seconds
+$this->session->mark_as_temp('item', 300);
+你也可以同时标记多个值为 tempdata ，有下面两种不同的方式， 这取决于你是否要将所有的值都设置成相同的过期时间:
+
+```
+// Both 'item' and 'item2' will expire after 300 seconds
+$this->session->mark_as_temp(array('item', 'item2'), 300);
+
+// 'item' will be erased after 300 seconds, while 'item2'
+// will do so after only 240 seconds
+$this->session->mark_as_temp(array(
+    'item'  => 300,
+    'item2' => 240
+));
+```
+使用下面的方法来添加 tempdata:
+
+```
+$_SESSION['item'] = 'value';
+$this->session->mark_as_temp('item', 300); // Expire in 5 minutes
+```
+或者，也可以使用 set_tempdata() 方法:
+
+```
+$this->session->set_tempdata('item', 'value', 300);
+```
+你还可以传一个数组给 set_tempdata() 方法:
+
+```
+$tempdata = array('newuser' => TRUE, 'message' => 'Thanks for joining!');
+
+$this->session->set_tempdata($tempdata, NULL, $expire);
+```
