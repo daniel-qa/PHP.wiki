@@ -94,6 +94,18 @@ $this->session->set_tempdata($tempdata, NULL, $expire);
 
 你可以在你的配置文件 **application/config/config.php 中找到下面的关于 session 的配置参数：**
 
+注解
+
+如果上面的某个参数没有配置，Session 类将会试图读取 php.ini 配置文件中的 session 相关的配置 （例如 'sess_expire_on_close'）。但是，请不要依赖于这个行为，因为这可能会导致不可预期的结果，而且 这也有可能在未来的版本中修改。请合理的配置每一个参数。
+
+除了上面的这些参数之外，cookie 和 session 原生的驱动还会公用下面这些 由 [输入类](https://codeigniter.org.cn/userguide3/libraries/input.html) 和 [安全类](https://codeigniter.org.cn/userguide3/libraries/security.html) 提供的配置参数。
+
+```
+参数	        默认值	描述
+cookie_domain	''	session 可用的域
+cookie_path	/	session 可用的路径
+cookie_secure	FALSE	是否只在加密连接（HTTPS）时创建 session cookie
+```
 
 ### [Session 驱动](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id13)
 
