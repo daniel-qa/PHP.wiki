@@ -26,3 +26,8 @@ models/ 目录下的模型类
 添加 autoload 数组时不用包含文件扩展名（.php）
 
 **另外，如果你想让 CodeIgniter 使用 [Composer](https://getcomposer.org/) 的自动加载， 只需将 application/config/config.php 配置文件中的 $config['composer_autoload'] 设置为 TRUE 或者设置为你自定义的路径**。
+
+
+### [什么是 Session 数据？](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id26)
+
+CodeIgniter 还提供了两种特殊类型的 session 数据：flashdata 和 tempdata ，
