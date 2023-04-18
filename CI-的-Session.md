@@ -107,6 +107,6 @@ memcached
 ```
 默认情况下，初始化 session 时将使用 [文件驱动](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id14) ，因为这是最安全的选择，可以在所有地方按预期工作 （几乎所有的环境下都有文件系统）。
 
-但是，你也可以通过 application/config/config.php 配置文件中的 $config['sess_driver'] 参数来使用任何其他的驱动。特别提醒的是，每一种驱动都有它自己的注意事项，所以在你选择之前， 确定你熟悉它们。
+但是，你也可以**通过 application/config/config.php 配置文件中的 $config['sess_driver'] 参数来使用任何其他的驱动**。特别提醒的是，每一种驱动都有它自己的注意事项，所以在你选择之前， 确定你熟悉它们。
 
 另外，如果默认提供的这些不能满足你的需求，你也可以创建和使用 [自定义驱动](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id19) 。
