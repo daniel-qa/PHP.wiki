@@ -63,7 +63,7 @@ isset($_SESSION['some_name'])
 ```
 * 删除session
 
-**使用 unset,unset_userdata**
+**使用 unset, unset_userdata**
 
 ```
 unset($_SESSION['some_name']);
