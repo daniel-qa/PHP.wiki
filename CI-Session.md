@@ -32,11 +32,7 @@ CodeIgniter 使用了相同的方式来访问 session 数据，同时使用了 P
 
 $name = $_SESSION['name'];
 
-// or:
-
 $name = $this->session->name
-
-// or:
 
 $name = $this->session->userdata('name');
 ```
