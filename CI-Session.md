@@ -62,6 +62,9 @@ $this->session->has_userdata('some_name');
 isset($_SESSION['some_name'])
 ```
 * 删除session
+
+**使用 unset**
+
 ```
 unset($_SESSION['some_name']);
 
