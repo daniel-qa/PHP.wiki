@@ -88,7 +88,8 @@ $tempdata = array('newuser' => TRUE, 'message' => 'Thanks for joining!');
 $this->session->set_tempdata($tempdata, NULL, $expire);
 ```
 
-### [Session 参数](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id34)
+### [Session 参数](https://codeigniter.org.cn/userguide3/libraries/sessions.html#id12)
+
 在 CodeIgniter 中通常所有的东西都是拿来直接就可以用的，尽管如此，session 对于所有的程序来说， 都是一个非常敏感的部分，所以必须要小心的配置它。请花点时间研究下下面所有的选项以及每个选项的作用。
 
 你可以在你的配置文件 **application/config/config.php 中找到下面的关于 session 的配置参数：**
