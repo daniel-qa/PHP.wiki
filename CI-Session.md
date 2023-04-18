@@ -56,7 +56,7 @@ $this->session->set_userdata($newdata);
 ```
 $this->session->set_userdata('some_name', 'some_value');
 ```
-当你想要检查某个session值是否存在的时候可以使用has_userdata 和isset
+当你想要检查某个session值是否存在的时候可以使用**has_userdata 和 isset**
 ```
 $this->session->has_userdata('some_name');
 isset($_SESSION['some_name'])
